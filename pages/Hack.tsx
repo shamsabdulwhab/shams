@@ -2,13 +2,6 @@ import { useEffect, useState } from 'react';
 import SubHeader from '../components/SubHeader';
 import './Hack.css';
 
-// TODO: Replace these placeholder imports with actual design images
-// Placeholder images - replace with your actual design images
-// import designImage1 from '../src/assets/images/design1.png';
-// import designImage2 from '../src/assets/images/design2.png';
-// import designImage3 from '../src/assets/images/design3.png';
-// import designImage4 from '../src/assets/images/design4.png';
-// import designImage5 from '../src/assets/images/design5.png';
 
 const Hack = () => {
   const [activeSection, setActiveSection] = useState('overview');

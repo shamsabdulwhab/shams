@@ -55,7 +55,7 @@ function AppContent() {
 
 function App() {
   return (
-    <Router basename="/shams">
+    <Router>
       <AppContent />
     </Router>
   )
